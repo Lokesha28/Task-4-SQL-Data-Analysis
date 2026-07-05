@@ -1,0 +1,1 @@
+# Task 4 - SQL for Data Analysis## ObjectivePerform SQL data analysis using MySQL.## Tools Used- MySQL Workbench## Dataset- Customers and Orders tables## SQL Concepts Used- SELECT- WHERE- ORDER BY- GROUP BY- INNER JOIN- Subqueries- Aggregate Functions (AVG)- Views- Indexes## OutcomeSuccessfully performed SQL queries and analyzed data.
